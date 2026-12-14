@@ -1,0 +1,51 @@
+NAME    SIZE TYPE MOUNTPOINT MODEL
+sda      20G disk            VBOX HARDDISK
+├─sda1   19G part /          
+├─sda2    1K part            
+└─sda5 1022M part [SWAP]     
+sdb       2G disk            VBOX HARDDISK
+sr0    1024M rom             VBOX CD-ROM
+=== Размер сектора (байт) ===
+512
+=== Количество секторов (по 512 Б) ===
+4194304
+=== Детально через lsblk ===
+NAME       SIZE LOG-SEC PHY-SEC
+sdb  2147483648     512     512
+NAME   MAJ:MIN RM SIZE RO TYPE MOUNTPOINTS
+sdb      8:16   0   2G  0 disk 
+└─sdb1   8:17   0   1G  0 part 
+Disk /dev/sdb: 2 GiB, 2147483648 bytes, 4194304 sectors
+Disk model: VBOX HARDDISK   
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: BF9D6874-D994-4F6D-934E-FD22858E206C
+
+Device     Start     End Sectors Size Type
+/dev/sdb1   2048 2099199 2097152   1G Linux filesystem
+Creating filesystem with 262144 4k blocks and 65536 inodes
+Filesystem UUID: a97c6c8b-3cfc-48fc-ad12-f4d57e7dc099
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376
+
+Allocating group tables: 0/8         done                            
+Writing inode tables: 0/8         done                            
+Creating journal (8192 blocks): done
+Writing superblocks and filesystem accounting information: 0/8         done
+
+/dev/sdb1: UUID="a97c6c8b-3cfc-48fc-ad12-f4d57e7dc099" BLOCK_SIZE="4096" TYPE="ext4" PARTUUID="1861c6f5-5dcb-48c0-be6e-69a1299e62b4"
+TARGET     SOURCE    FSTYPE OPTIONS
+/mnt/disk1 /dev/sdb1 ext4   rw,relatime
+Файловая система Размер Использовано  Дост Использовано% Cмонтировано в
+udev               448M            0  448M            0% /dev
+tmpfs               97M         1,1M   96M            2% /run
+/dev/sda1           19G          12G  5,7G           68% /
+tmpfs              484M            0  484M            0% /dev/shm
+tmpfs              5,0M            0  5,0M            0% /run/lock
+tmpfs              1,0M            0  1,0M            0% /run/credentials/systemd-journald.service
+tmpfs              484M         4,0K  484M            1% /tmp
+tmpfs              1,0M            0  1,0M            0% /run/credentials/getty@tty1.service
+tmpfs               97M         140K   97M            1% /run/user/1000
+/dev/sdb1          974M         284K  906M            1% /mnt/disk1

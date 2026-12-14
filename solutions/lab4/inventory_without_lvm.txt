@@ -1,0 +1,214 @@
+============================================
+ ПАСПОРТ СИСТЕМЫ  (формат v4)
+ Дата: Вт 15 дек 2026 00:16:01 MSK
+ Запустил: shv3ps
+============================================
+
+=== Дата ===
+Вт 15 дек 2026 00:15:55 MSK
+
+=== Имя хоста ===
+debian
+
+=== Информация о пользователе ===
+shv3ps
+---
+shv3ps   sshd         2026-12-14 16:59 (10.0.2.2)
+shv3ps   seat0        2026-12-14 16:59 (:0)
+
+=== Рабочий каталог ===
+/home/shv3ps
+
+=== Файлы в каталоге ===
+lab3_artifacts
+lab4_artifacts
+PASSPORT
+script_passport_v2.sh
+script_passport_v3.sh
+script_passport_v4.sh
+scripts
+Видео
+Документы
+Загрузки
+Изображения
+Музыка
+Общедоступные
+-р
+Рабочий стол
+Шаблоны
+
+=== Имя ядра ===
+Linux
+
+=== Версия ядра ===
+6.12.107+deb13-amd64
+
+=== Архитектура ===
+x86_64
+
+=== Версия ОС ===
+13
+
+=== Модель CPU ===
+12th Gen Intel(R) Core(TM) i7-12700H
+
+=== Частота CPU (MHz) ===
+2687.998
+
+=== Логические ядра ===
+2
+
+=== Размер кэша ===
+L1d cache:                               96 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                2,5 MiB (2 instances)
+L3 cache:                                48 MiB (2 instances)
+
+=== Оперативная память ===
+967Mi
+
+=== Материнская плата ===
+Oracle Corporation
+VirtualBox
+
+=== BIOS ===
+VirtualBox
+12/01/2006
+
+=== PCI-устройства ===
+00:00.0 Host bridge: Intel Corporation 440FX - 82441FX PMC [Natoma] (rev 02)
+00:01.0 ISA bridge: Intel Corporation 82371SB PIIX3 ISA [Natoma/Triton II]
+00:01.1 IDE interface: Intel Corporation 82371AB/EB/MB PIIX4 IDE (rev 01)
+00:02.0 VGA compatible controller: VMware SVGA II Adapter
+00:03.0 Ethernet controller: Intel Corporation 82540EM Gigabit Ethernet Controller (rev 02)
+00:04.0 System peripheral: InnoTek Systemberatung GmbH VirtualBox Guest Service
+00:05.0 Multimedia audio controller: Intel Corporation 82801AA AC'97 Audio Controller (rev 01)
+00:06.0 USB controller: Apple Inc. KeyLargo/Intrepid USB
+00:07.0 Bridge: Intel Corporation 82371AB/EB/MB PIIX4 ACPI (rev 08)
+00:0b.0 USB controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB2 EHCI Controller
+00:0d.0 SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)
+
+=== Пользователи ===
+Пользователь: root (UID=0)
+  Группы: root
+  Последняя смена пароля: Nov 18, 2026
+  Последний вход: pts/0 Wed Nov 18 21:45:03 +0300 2026
+
+Пользователь: nobody (UID=65534)
+  Группы: nogroup
+  Последняя смена пароля: Sep 22, 2026
+  Последний вход: **Never logged in**
+
+Пользователь: shv3ps (UID=1000)
+  Группы: shv3ps cdrom floppy sudo audio dip video plugdev users netdev scanner bluetooth lpadmin
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: ssh 10.0.2.2 Mon Dec 14 16:59:36 +0300 2026
+
+Пользователь: prokofevmikhail (UID=1001)
+  Группы: prokofevmikhail users
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: pts/2 10.0.2.2 Tue Nov 17 19:50:02 +0300 2026
+
+Пользователь: pma (UID=1002)
+  Группы: pma sudo users
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: ssh 10.0.2.2 Wed Nov 18 22:39:02 +0300 2026
+
+Пользователь: u1 (UID=1003)
+  Группы: u1 project
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: pts/0 Wed Nov 18 22:45:38 +0300 2026
+
+Пользователь: u2 (UID=1004)
+  Группы: u2 project
+  Последняя смена пароля: Nov 18, 2026
+  Последний вход: **Never logged in**
+
+Пользователь: u3 (UID=1005)
+  Группы: u3 project
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: **Never logged in**
+
+Пользователь: u4 (UID=1006)
+  Группы: u4 readers
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: pts/0 Wed Nov 18 21:47:56 +0300 2026
+
+Пользователь: u5 (UID=1007)
+  Группы: u5 readers
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: **Never logged in**
+
+
+=== Параметры sshd ===
+Эффективные параметры (sshd -T):
+
+  permitrootlogin = no [задан явно]
+  port = 22 [по умолчанию]
+  logingracetime = 30 [задан явно]
+  maxauthtries = 2 [задан явно]
+  passwordauthentication = no [задан явно]
+  pubkeyauthentication = yes [задан явно]
+
+=== Топ-5 процессов по памяти ===
+    PID    PPID USER     %MEM CMD
+   1854    1820 shv3ps   23.9 /home/shv3ps/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node --dns-result-order=ipv4first /home/shv3ps/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+   1874    1820 shv3ps    7.8 /home/shv3ps/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node /home/shv3ps/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/out/bootstrap-fork --type=agentHost --logsPath /home/shv3ps/.vscode-server/data/logs/20261215T001155 --user-data-dir /home/shv3ps/.vscode-server/data --telemetry-level all
+   1265    1259 shv3ps    6.1 cinnamon --replace
+   1820    1814 shv3ps    5.7 /home/shv3ps/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node /home/shv3ps/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-be2041cd-62a3-4e2c-acf6-84337b109936
+   1957    1874 shv3ps    4.4 /home/shv3ps/.vscode-server/cli/servers/Stable-c1c08d4bc39acf595a956a93846b9cd257d466af/server/node_modules/@microsoft/copilot-sdk-linux-x64/prebuilds/linux-x64/copilot-runtime --headless --no-auto-update --log-level info --stdio --no-auto-login
+
+=== Подозрительные учётные записи ===
+Пользователи с пустым паролем в /etc/shadow:
+  (не найдены)
+
+Пользователи с UID=0 (кроме root):
+  (не найдены)
+
+=== Файлы с SUID ===
+В /usr/bin:
+   980653    164 -rwsr-xr-x   1 root     root       166848 июл 15 08:02 /usr/bin/ntfs-3g
+   917734     72 -rwsr-xr-x   1 root     root        70888 апр 19  2025 /usr/bin/chfn
+   919377     20 -rwsr-xr-x   1 root     root        18816 июл 31 18:34 /usr/bin/newgrp
+   919882     84 -rwsr-xr-x   1 root     root        84360 июл 31 18:34 /usr/bin/su
+   917740    116 -rwsr-xr-x   1 root     root       118168 апр 19  2025 /usr/bin/passwd
+   966381     32 -rwsr-xr-x   1 root     root        30952 янв 17  2025 /usr/bin/pkexec
+   920719     56 -rwsr-xr-x   1 root     root        55688 июл 31 18:34 /usr/bin/umount
+   972101     40 -rwsr-xr-x   1 root     root        39224 июл 16  2025 /usr/bin/fusermount3
+   917739     88 -rwsr-xr-x   1 root     root        88568 апр 19  2025 /usr/bin/gpasswd
+   954413    300 -rwsr-xr-x   1 root     root       306456 апр 11  2026 /usr/bin/sudo
+   917736     52 -rwsr-xr-x   1 root     root        52936 апр 19  2025 /usr/bin/chsh
+   920717     72 -rwsr-xr-x   1 root     root        72072 июл 31 18:34 /usr/bin/mount
+
+В /usr/sbin:
+   981062    420 -rwsr-xr--   1 root     dip        428424 фев 18  2025 /usr/sbin/pppd
+
+=== Диски ===
+Устройство | Объём | Сектор (Б) | Секторов | Модель
+/dev/sda | 20G | 512 | 41943040 | VBOX HARDDISK
+
+=== Разделы ===
+Раздел | Диск | Размер | Таблица разделов | PARTUUID
+/dev/sda1 | /dev/sda | 19G | dos | c7f8f2fa-01
+/dev/sda2 | /dev/sda | 1K | dos | c7f8f2fa-02
+/dev/sda5 | /dev/sda | 1022M | dos | c7f8f2fa-05
+
+=== Файловые системы ===
+Устройство | Тип | UUID | Метка | Размер | Занято | Исп.%
+/dev/sda1 | ext4 | 2e0a8168-418d-4abb-97c4-616b859afb38 | — | 19G | 12G | 67%
+/dev/sda2 | — | — | — | 1K | — | —
+/dev/sda5 | swap | 7e317427-4188-4f2c-8b3c-30536cd6eb39 | — | 1022M | — | —
+
+=== Точки монтирования ===
+Смонтированные дисковые ФС:
+Источник | Точка монтирования | Тип | Опции
+/dev/sda1 | / | ext4 | rw,relatime,errors=remount-ro
+
+Сверка с /etc/fstab:
+  [смонтировано]    / (ext4) <- UUID=2e0a8168-418d-4abb-97c4-616b859afb38
+  [НЕ СМОНТИРОВАНО] /media/cdrom0 (udf,iso9660) <- /dev/sr0
+Несмонтированных записей в /etc/fstab: 1
+
+=== LVM ===
+LVM не используется
+

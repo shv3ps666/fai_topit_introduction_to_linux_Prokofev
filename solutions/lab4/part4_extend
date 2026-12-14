@@ -1,0 +1,33 @@
+=== ДО расширения lv_linear ===
+NAME               MAJ:MIN RM SIZE RO TYPE MOUNTPOINTS
+sdc                  8:32   0   2G  0 disk 
+└─sdc1               8:33   0   2G  0 part 
+  └─gr01-lv_linear 254:0    0   3G  0 lvm  /mnt/vol1
+sdd                  8:48   0   2G  0 disk 
+└─sdd1               8:49   0   2G  0 part 
+  └─gr01-lv_linear 254:0    0   3G  0 lvm  /mnt/vol1
+sdi                  8:128  0   2G  0 disk 
+└─sdi1               8:129  0   2G  0 part 
+  VG   #PV #LV #SN Attr   VSize VFree   
+  gr01   2   1   0 wz--n- 3,99g 1016,00m
+  LV        VG   Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_linear gr01 -wi-ao---- 3,00g                                                    
+Файловая система           Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/mapper/gr01-lv_linear   2,9G         792K  2,8G            1% /mnt/vol1
+=== ПОСЛЕ расширения lv_linear ===
+NAME               MAJ:MIN RM SIZE RO TYPE MOUNTPOINTS
+sdc                  8:32   0   2G  0 disk 
+└─sdc1               8:33   0   2G  0 part 
+  └─gr01-lv_linear 254:0    0   4G  0 lvm  /mnt/vol1
+sdd                  8:48   0   2G  0 disk 
+└─sdd1               8:49   0   2G  0 part 
+  └─gr01-lv_linear 254:0    0   4G  0 lvm  /mnt/vol1
+sdi                  8:128  0   2G  0 disk 
+└─sdi1               8:129  0   2G  0 part 
+  └─gr01-lv_linear 254:0    0   4G  0 lvm  /mnt/vol1
+  VG   #PV #LV #SN Attr   VSize  VFree 
+  gr01   3   1   0 wz--n- <5,99g <1,99g
+  LV        VG   Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv_linear gr01 -wi-ao---- 4,00g                                                    
+Файловая система           Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/mapper/gr01-lv_linear   3,9G         792K  3,7G            1% /mnt/vol1

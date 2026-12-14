@@ -1,0 +1,29 @@
+Корневое устройство: /dev/sda1
+Filesystem magic number:  0xEF53
+Filesystem state:         clean
+Inode count:              1245184
+Block count:              4980480
+Reserved block count:     249024
+Free blocks:              1813639
+Free inodes:              1057268
+Block size:               4096
+Last write time:          Mon Dec 14 17:05:14 2026
+Mount count:              33
+Файловая система Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/sda1           19G          12G  5,7G           68% /
+Файловая система  Iнодов IИспользовано IСвободно IИспользовано% Cмонтировано в
+/dev/sda1        1245184        187939   1057245            16% /
+=== ДО изменения резерва ===
+Block count:              262144
+Reserved block count:     13107
+Block size:               4096
+Файловая система Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/sdb1          974M         284K  906M            1% /mnt/disk1
+tune2fs 1.47.2 (1-Jan-2025)
+Setting reserved blocks percentage to 1% (2621 blocks)
+=== ПОСЛЕ изменения резерва ===
+Block count:              262144
+Reserved block count:     2621
+Block size:               4096
+Файловая система Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/sdb1          974M         284K  947M            1% /mnt/disk1

@@ -1,0 +1,76 @@
+=== journalctl ===
+дек 14 22:27:32 debian systemd[1]: Expecting device dev-mapper-gr03\x2dlv_mirror.device - /dev/mapper/gr03-lv_mirror...
+дек 14 22:27:32 debian systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+дек 14 22:27:32 debian systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+дек 14 22:27:32 debian lvm[337]:   WARNING: Couldn't find device with uuid 7RB5r1-wQqt-gpsL-Xgg8-jp5J-eiZh-fsQkUV.
+дек 14 22:27:32 debian lvm[337]:   WARNING: VG gr03 is missing PV 7RB5r1-wQqt-gpsL-Xgg8-jp5J-eiZh-fsQkUV (last written to /dev/sdh1).
+дек 14 22:27:32 debian lvm[337]:   1 logical volume(s) in volume group "gr02" monitored
+дек 14 22:27:32 debian lvm[337]:   1 logical volume(s) in volume group "gr01" monitored
+дек 14 22:27:32 debian systemd[1]: Finished lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling.
+дек 14 22:27:33 debian lvm[453]: PV /dev/sdi1 online, VG gr02 is complete.
+дек 14 22:27:33 debian lvm[453]: VG gr02 finished
+дек 14 22:27:33 debian lvm[454]: PV /dev/sde1 online, VG gr02 is complete.
+дек 14 22:27:33 debian lvm[454]: VG gr02 finished
+дек 14 22:27:33 debian lvm[464]: PV /dev/sdd1 online, VG gr01 is complete.
+дек 14 22:27:33 debian lvm[464]: VG gr01 finished
+дек 14 22:27:33 debian lvm[463]: PV /dev/sdf1 online, VG gr03 incomplete (need 1).
+дек 14 22:27:33 debian lvm[458]: PV /dev/sdh1 online, VG gr01 is complete.
+дек 14 22:27:33 debian lvm[458]: VG gr01 finished
+дек 14 22:27:33 debian lvm[462]: PV /dev/sdc1 online, VG gr01 is complete.
+дек 14 22:27:33 debian lvm[462]: VG gr01 finished
+дек 14 22:27:37 debian systemd[1]: dev-mapper-gr03\x2dlv_mirror.device: Job dev-mapper-gr03\x2dlv_mirror.device/start timed out.
+дек 14 22:27:37 debian systemd[1]: Timed out waiting for device dev-mapper-gr03\x2dlv_mirror.device - /dev/mapper/gr03-lv_mirror.
+дек 14 22:27:37 debian systemd[1]: Dependency failed for mnt-vol3.mount - /mnt/vol3.
+дек 14 22:27:37 debian systemd[1]: mnt-vol3.mount: Job mnt-vol3.mount/start failed with result 'dependency'.
+дек 14 22:27:37 debian systemd[1]: Dependency failed for systemd-fsck@dev-mapper-gr03\x2dlv_mirror.service - File System Check on /dev/mapper/gr03-lv_mirror.
+дек 14 22:27:37 debian systemd[1]: systemd-fsck@dev-mapper-gr03\x2dlv_mirror.service: Job systemd-fsck@dev-mapper-gr03\x2dlv_mirror.service/start failed with result 'dependency'.
+дек 14 22:27:37 debian systemd[1]: dev-mapper-gr03\x2dlv_mirror.device: Job dev-mapper-gr03\x2dlv_mirror.device/start failed with result 'timeout'.
+=== dmesg ===
+[    6.926958] device-mapper: ioctl: 4.48.0-ioctl (2023-03-01) initialised: dm-devel@lists.linux.dev
+[    8.419022] systemd[1]: Listening on dm-event.socket - Device-mapper event daemon FIFOs.
+[    8.419048] systemd[1]: Listening on lvm2-lvmpolld.socket - LVM2 poll daemon socket.
+[    8.449827] systemd[1]: Starting lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+[    9.721202] EXT4-fs (dm-0): mounted filesystem 23ceaced-ee0f-4bc6-9033-c1a3fbe87366 r/w with ordered data mode. Quota mode: none.
+[    9.738438] EXT4-fs (dm-1): mounted filesystem 08b325fd-2042-4e58-8a7b-78a727bb1591 r/w with ordered data mode. Quota mode: none.
+=== LVM диагностика (поломка) ===
+  PV         VG   Fmt  Attr PSize  PFree   
+  /dev/sdc1  gr01 lvm2 a--  <2,00g       0 
+  /dev/sdd1  gr01 lvm2 a--  <2,00g       0 
+  /dev/sde1  gr02 lvm2 a--  <2,00g       0 
+  /dev/sdf1  gr03 lvm2 a--  <2,00g 1016,00m
+  /dev/sdh1  gr01 lvm2 a--  <2,00g   <1,99g
+  /dev/sdi1  gr02 lvm2 a--  <2,00g       0 
+  [unknown]  gr03 lvm2 a-m  <2,00g 1016,00m
+  VG   #PV #LV #SN Attr   VSize  VFree 
+  gr01   3   1   0 wz--n- <5,99g <1,99g
+  gr02   2   1   0 wz--n-  3,99g     0 
+  gr03   2   1   0 wz-pn-  3,99g  1,98g
+  LV                   VG   Attr       LSize Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert Devices                                    
+  lv_linear            gr01 -wi-ao---- 4,00g                                                     /dev/sdc1(0)                               
+  lv_linear            gr01 -wi-ao---- 4,00g                                                     /dev/sdd1(0)                               
+  lv_linear            gr01 -wi-ao---- 4,00g                                                     /dev/sdh1(0)                               
+  lv_stripe            gr02 -wi-ao---- 3,99g                                                     /dev/sdi1(0),/dev/sde1(0)                  
+  lv_mirror            gr03 rwi---r-p- 1,00g                                                     lv_mirror_rimage_0(0),lv_mirror_rimage_1(0)
+  [lv_mirror_rimage_0] gr03 Iwi---r--- 1,00g                                                     /dev/sdf1(1)                               
+  [lv_mirror_rimage_1] gr03 Iwi---r-p- 1,00g                                                     [unknown](1)                               
+  [lv_mirror_rmeta_0]  gr03 ewi---r--- 4,00m                                                     /dev/sdf1(0)                               
+  [lv_mirror_rmeta_1]  gr03 ewi---r-p- 4,00m                                                     [unknown](0)                               
+Важные данные на зеркале RAID1: Пн 14 дек 2026 22:16:46 MSK
+
+=== После восстановления зеркала ===
+  LV                   VG   Attr       Cpy%Sync Devices                                    
+  lv_mirror            gr03 rwi-aor--- 100,00   lv_mirror_rimage_0(0),lv_mirror_rimage_1(0)
+  [lv_mirror_rimage_0] gr03 iwi-aor---          /dev/sdf1(1)                               
+  [lv_mirror_rimage_1] gr03 iwi-aor---          /dev/sdg1(1)                               
+  [lv_mirror_rmeta_0]  gr03 ewi-aor---          /dev/sdf1(0)                               
+  [lv_mirror_rmeta_1]  gr03 ewi-aor---          /dev/sdg1(0)                               
+  PV         VG   Fmt  Attr PSize  PFree   
+  /dev/sdc1  gr01 lvm2 a--  <2,00g       0 
+  /dev/sdd1  gr01 lvm2 a--  <2,00g       0 
+  /dev/sde1  gr02 lvm2 a--  <2,00g       0 
+  /dev/sdf1  gr03 lvm2 a--  <2,00g 1016,00m
+  /dev/sdg1  gr03 lvm2 a--  <2,00g 1016,00m
+  /dev/sdh1  gr01 lvm2 a--  <2,00g   <1,99g
+  /dev/sdi1  gr02 lvm2 a--  <2,00g       0 
+  VG   #PV #LV #SN Attr   VSize VFree
+  gr03   2   1   0 wz--n- 3,99g 1,98g

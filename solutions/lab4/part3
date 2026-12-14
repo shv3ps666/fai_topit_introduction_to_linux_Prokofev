@@ -1,0 +1,41 @@
+=== ДО увеличения ===
+Файловая система Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/sdb1          974M         284K  947M            1% /mnt/disk1
+Disk /dev/sdb: 2 GiB, 2147483648 bytes, 4194304 sectors
+Disk model: VBOX HARDDISK   
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: BF9D6874-D994-4F6D-934E-FD22858E206C
+
+Device     Start     End Sectors Size Type
+/dev/sdb1   2048 2099199 2097152   1G Linux filesystem
+
+
+=== ПОСЛЕ изменения раздела ===
+Disk /dev/sdb: 2 GiB, 2147483648 bytes, 4194304 sectors
+Disk model: VBOX HARDDISK   
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: BF9D6874-D994-4F6D-934E-FD22858E206C
+
+Device     Start     End Sectors Size Type
+/dev/sdb1   2048 4192255 4190208   2G Linux filesystem
+
+
+
+=== Проверка ФС (e2fsck) ===
+/dev/sdb1: 13/131072 files (0.0% non-contiguous), 17261/523776 blocks
+=== Размер раздела в байтах ===
+2145386496
+=== Увеличение ФС (resize2fs) ===
+Resizing the filesystem on /dev/sdb1 to 523776 (4k) blocks.
+The filesystem on /dev/sdb1 is now 523776 (4k) blocks long.
+
+=== После монтирования ===
+debian
+Файловая система Размер Использовано  Дост Использовано% Cмонтировано в
+/dev/sdb1          2,0G         284K  1,9G            1% /mnt/disk1

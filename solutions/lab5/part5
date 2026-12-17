@@ -1,0 +1,51 @@
+=== Блок А: docker ps ===
+CONTAINER ID   IMAGE                         COMMAND                  CREATED          STATUS          PORTS                                     NAMES
+a41ba9b3a31c   wordpress:6.8-php8.3-apache   "docker-entrypoint.s…"   18 seconds ago   Up 16 seconds   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   wp_web
+0d380c31bb47   mysql:8.0                     "docker-entrypoint.s…"   4 minutes ago    Up 4 minutes    3306/tcp, 33060/tcp                       wp_db
+=== Блок А: docker stats ===
+CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT    MEM %     NET I/O         BLOCK I/O        PIDS
+a41ba9b3a31c   wp_web    0.02%     81.97MiB / 3.83GiB   2.09%     2.63kB / 126B   138MB / 50.7MB   6
+0d380c31bb47   wp_db     1.57%     415.4MiB / 3.83GiB   10.59%    7.81kB / 126B   71.2MB / 264MB   37
+=== Блок А: curl -I http://localhost:8080 ===
+HTTP/1.1 302 Found
+Date: Wed, 16 Dec 2026 19:23:43 GMT
+Server: Apache/2.4.65 (Debian)
+X-Powered-By: PHP/8.3.28
+Expires: Wed, 11 Jan 1984 05:00:00 GMT
+Cache-Control: no-cache, must-revalidate, max-age=0, no-store, private
+X-Redirect-By: WordPress
+Location: http://localhost:8080/wp-admin/install.php
+Content-Type: text/html; charset=UTF-8
+
+=== Блок Б: ls -l env-файлов ===
+-rw------- 1 root root  99 дек 16 22:37 /wp/db.env
+-rw------- 1 root root 106 дек 16 22:37 /wp/wp.env
+=== Содержимое /wp/db.env ===
+MYSQL_ROOT_PASSWORD=rootpass_lab5
+MYSQL_DATABASE=wpdb
+MYSQL_USER=wpuser
+MYSQL_PASSWORD=wppass_lab5
+=== Содержимое /wp/wp.env ===
+WORDPRESS_DB_HOST=wp_db
+WORDPRESS_DB_NAME=wpdb
+WORDPRESS_DB_USER=wpuser
+WORDPRESS_DB_PASSWORD=wppass_lab5
+=== Блок Б: docker ps ===
+CONTAINER ID   IMAGE                         COMMAND                  CREATED         STATUS         PORTS                                     NAMES
+99ece7939b67   wordpress:6.8-php8.3-apache   "docker-entrypoint.s…"   2 minutes ago   Up 2 minutes   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   wp_web
+f879b34de473   mysql:8.0                     "docker-entrypoint.s…"   2 minutes ago   Up 2 minutes   3306/tcp, 33060/tcp                       wp_db
+=== Блок Б: docker stats ===
+CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT   MEM %     NET I/O          BLOCK I/O         PIDS
+99ece7939b67   wp_web    0.00%     128.4MiB / 512MiB   25.09%    500kB / 113kB    125MB / 67.5MB    11
+f879b34de473   wp_db     1.95%     423.5MiB / 512MiB   82.71%    44.4kB / 480kB   90.1MB / 17.3MB   38
+=== Блок Б: ограничения из docker inspect ===
+/wp_db: Memory=536870912 NanoCpus=500000000 OOMKilled=false Restart=unless-stopped
+/wp_web: Memory=536870912 NanoCpus=500000000 OOMKilled=false Restart=unless-stopped
+=== Блок Б: curl -I http://localhost:8080 ===
+HTTP/1.1 200 OK
+Date: Wed, 16 Dec 2026 19:40:10 GMT
+Server: Apache/2.4.65 (Debian)
+X-Powered-By: PHP/8.3.28
+Link: <http://127.0.0.1:8080/index.php?rest_route=/>; rel="https://api.w.org/"
+Content-Type: text/html; charset=UTF-8
+

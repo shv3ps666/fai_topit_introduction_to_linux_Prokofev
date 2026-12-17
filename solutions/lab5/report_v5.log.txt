@@ -1,0 +1,28 @@
+Script was launched Вт 03 ноя 2026 20:29:56 MSK
+Script was launched Вт 03 ноя 2026 20:30:25 MSK
+2026-11-18 18:27:01 | format=v3 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-11-18 19:33:21 | format=v3 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-11-18 20:15:58 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 20:31:24 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 20:32:06 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 20:39:12 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 20:39:26 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 20:39:37 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 20:40:53 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 20:41:04 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 21:27:08 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 21:27:23 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 21:27:40 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 21:36:25 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-18 21:43:39 | format=v3 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-11-18 21:43:44 | format=v3 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-11-18 21:43:52 | format=v3 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-11-18 21:47:03 | format=v3 | user=root | report=PASSPORT/inventory.txt
+2026-11-19 10:51:12 | format=v3 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-12-14 23:42:18 | format=v4 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-12-14 23:42:20 | format=v4 | user=shv3ps | report=PASSPORT/inventory_with_lvm.txt
+2026-12-14 23:44:20 | format=v4 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-12-14 23:44:22 | format=v4 | user=shv3ps | report=PASSPORT/inventory_with_lvm.txt
+2026-12-16 22:46:13 | format=v5 | user=shv3ps | report=PASSPORT/inventory.txt
+2026-12-16 22:46:22 | format=v5 | user=shv3ps | report=PASSPORT/inventory_docker_running.txt
+2026-12-16 22:47:12 | format=v5 | user=shv3ps | report=PASSPORT/inventory_docker_stopped.txt

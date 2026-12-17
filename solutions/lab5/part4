@@ -1,0 +1,110 @@
+=== 1. Bind mount ===
+total 8
+drwxrwxr-x 2 ubuntu ubuntu   60 Dec 16 18:47 .
+drwxr-xr-x 1 root   root   4096 Dec 16 18:47 ..
+-rw-rw-r-- 1 ubuntu ubuntu   38 Dec 16 18:47 host_file.txt
+итого 8
+drwxrwxr-x  2 shv3ps shv3ps  80 дек 16 21:47 .
+drwxrwxrwt 16 root   root   360 дек 16 21:47 ..
+-rw-r--r--  1 root   root    46 дек 16 21:47 container_file.txt
+-rw-rw-r--  1 shv3ps shv3ps  38 дек 16 21:47 host_file.txt
+Файл создан в контейнере
+=== 2. Именованный том после удаления d2 ===
+Данные в именованном томе
+DRIVER    VOLUME NAME
+local     my_data
+[
+    {
+        "CreatedAt": "2026-12-16T21:47:21+03:00",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/my_data/_data",
+        "Name": "my_data",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+=== 3. docker cp ===
+Тест копирования docker cp
+=== 4. Публикация порта 8080 ===
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Wed, 16 Dec 2026 18:47:28 GMT
+Content-Type: text/html
+Content-Length: 896
+Last-Modified: Wed, 02 Dec 2026 17:52:24 GMT
+Connection: keep-alive
+ETag: "6b105ad8-380"
+Accept-Ranges: bytes
+
+LISTEN 0      4096         0.0.0.0:8080       0.0.0.0:*    users:(("docker-proxy",pid=13800,fd=8))  
+LISTEN 0      4096            [::]:8080          [::]:*    users:(("docker-proxy",pid=13808,fd=8))  
+=== 5. Сеть my_network и ping по имени ===
+PING u2 (172.18.0.3) 56(84) bytes of data.
+64 bytes from u2.my_network (172.18.0.3): icmp_seq=1 ttl=64 time=0.947 ms
+64 bytes from u2.my_network (172.18.0.3): icmp_seq=2 ttl=64 time=0.086 ms
+
+--- u2 ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1004ms
+rtt min/avg/max/mdev = 0.086/0.516/0.947/0.430 ms
+NETWORK ID     NAME         DRIVER    SCOPE
+8f394063ca22   bridge       bridge    local
+efca9d06480a   host         host      local
+85a88352febe   my_network   bridge    local
+f71a5c688180   none         null      local
+[
+    {
+        "Name": "my_network",
+        "Id": "85a88352febe92cf9497948dba7a30ddc87f2b7efb95a6924fb7339899e52260",
+        "Created": "2026-12-16T21:47:30.356372716+03:00",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {},
+        "Labels": {},
+        "Containers": {
+            "1180eaf467c8fdccf1a4b23a92f7bf806d151516d5fc7cf3054520347379939b": {
+                "Name": "u2",
+                "EndpointID": "2eb28117775c2efb72ec3c8056b35fe578bfcb37277f5684501a4e8a52009a28",
+                "MacAddress": "36:67:22:25:55:f3",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            },
+            "9b44d2dc26c1cfc537ea2b70dd0ae9f494ac9f751a67599ae5ec27a5433c2820": {
+                "Name": "u1",
+                "EndpointID": "edf9fe9a0b2345d9fbe7cd9b8bae65e9b2cd406c387efc0235dd9d62b148abc9",
+                "MacAddress": "9a:da:27:89:73:74",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.18.0.0/16": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 65531
+                    }
+                }
+            }
+        }
+    }
+]

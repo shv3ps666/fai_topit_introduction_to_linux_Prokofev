@@ -1,0 +1,298 @@
+============================================
+ ПАСПОРТ СИСТЕМЫ  (формат v4)
+ Дата: Ср 16 дек 2026 22:46:22 MSK
+ Запустил: shv3ps
+============================================
+
+=== Дата ===
+Ср 16 дек 2026 22:46:13 MSK
+
+=== Имя хоста ===
+debian
+
+=== Информация о пользователе ===
+shv3ps
+---
+shv3ps   sshd         2026-12-16 22:34 (10.0.2.2)
+shv3ps   seat0        2026-12-16 22:34 (:0)
+
+=== Рабочий каталог ===
+/home/shv3ps
+
+=== Файлы в каталоге ===
+docker_lab5
+lab3_artifacts
+lab4_artifacts
+lab5_artifacts
+PASSPORT
+script_passport_v2.sh
+script_passport_v3.sh
+script_passport_v4.sh
+script_passport_v5.sh
+scripts
+Видео
+Документы
+Загрузки
+Изображения
+Музыка
+Общедоступные
+-р
+Рабочий стол
+Шаблоны
+
+=== Имя ядра ===
+Linux
+
+=== Версия ядра ===
+6.12.107+deb13-amd64
+
+=== Архитектура ===
+x86_64
+
+=== Версия ОС ===
+13
+
+=== Модель CPU ===
+12th Gen Intel(R) Core(TM) i7-12700H
+
+=== Частота CPU (MHz) ===
+2687.998
+
+=== Логические ядра ===
+2
+
+=== Размер кэша ===
+L1d cache:                               96 KiB (2 instances)
+L1i cache:                               64 KiB (2 instances)
+L2 cache:                                2,5 MiB (2 instances)
+L3 cache:                                48 MiB (2 instances)
+
+=== Оперативная память ===
+3,8Gi
+
+=== Материнская плата ===
+Oracle Corporation
+VirtualBox
+
+=== BIOS ===
+VirtualBox
+12/01/2006
+
+=== PCI-устройства ===
+00:00.0 Host bridge: Intel Corporation 440FX - 82441FX PMC [Natoma] (rev 02)
+00:01.0 ISA bridge: Intel Corporation 82371SB PIIX3 ISA [Natoma/Triton II]
+00:01.1 IDE interface: Intel Corporation 82371AB/EB/MB PIIX4 IDE (rev 01)
+00:02.0 VGA compatible controller: VMware SVGA II Adapter
+00:03.0 Ethernet controller: Intel Corporation 82540EM Gigabit Ethernet Controller (rev 02)
+00:04.0 System peripheral: InnoTek Systemberatung GmbH VirtualBox Guest Service
+00:05.0 Multimedia audio controller: Intel Corporation 82801AA AC'97 Audio Controller (rev 01)
+00:06.0 USB controller: Apple Inc. KeyLargo/Intrepid USB
+00:07.0 Bridge: Intel Corporation 82371AB/EB/MB PIIX4 ACPI (rev 08)
+00:0b.0 USB controller: Intel Corporation 82801FB/FBM/FR/FW/FRW (ICH6 Family) USB2 EHCI Controller
+00:0d.0 SATA controller: Intel Corporation 82801HM/HEM (ICH8M/ICH8M-E) SATA Controller [AHCI mode] (rev 02)
+
+=== Пользователи ===
+Пользователь: root (UID=0)
+  Группы: root
+  Последняя смена пароля: Nov 18, 2026
+  Последний вход: pts/0 Wed Nov 18 21:45:03 +0300 2026
+
+Пользователь: nobody (UID=65534)
+  Группы: nogroup
+  Последняя смена пароля: Sep 22, 2026
+  Последний вход: **Never logged in**
+
+Пользователь: shv3ps (UID=1000)
+  Группы: shv3ps cdrom floppy sudo audio dip video plugdev users netdev scanner bluetooth lpadmin
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: ssh 10.0.2.2 Wed Dec 16 22:34:28 +0300 2026
+
+Пользователь: prokofevmikhail (UID=1001)
+  Группы: prokofevmikhail users
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: pts/2 10.0.2.2 Tue Nov 17 19:50:02 +0300 2026
+
+Пользователь: pma (UID=1002)
+  Группы: pma sudo users
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: ssh 10.0.2.2 Wed Nov 18 22:39:02 +0300 2026
+
+Пользователь: u1 (UID=1003)
+  Группы: u1 project
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: pts/0 Wed Nov 18 22:45:38 +0300 2026
+
+Пользователь: u2 (UID=1004)
+  Группы: u2 project
+  Последняя смена пароля: Nov 18, 2026
+  Последний вход: **Never logged in**
+
+Пользователь: u3 (UID=1005)
+  Группы: u3 project
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: **Never logged in**
+
+Пользователь: u4 (UID=1006)
+  Группы: u4 readers
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: pts/0 Wed Nov 18 21:47:56 +0300 2026
+
+Пользователь: u5 (UID=1007)
+  Группы: u5 readers
+  Последняя смена пароля: Nov 17, 2026
+  Последний вход: **Never logged in**
+
+
+=== Параметры sshd ===
+Эффективные параметры (sshd -T):
+
+  permitrootlogin = no [задан явно]
+  port = 22 [по умолчанию]
+  logingracetime = 30 [задан явно]
+  maxauthtries = 2 [задан явно]
+  passwordauthentication = no [задан явно]
+  pubkeyauthentication = yes [задан явно]
+
+=== Топ-5 процессов по памяти ===
+    PID    PPID USER     %MEM CMD
+   2195    2160 shv3ps   10.7 /home/shv3ps/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node --dns-result-order=ipv4first /home/shv3ps/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+   2689    2664 dnsmasq  10.2 mysqld
+   1775    1465 shv3ps    7.0 /usr/bin/gnome-software --gapplication-service
+   1733    1721 shv3ps    6.4 cinnamon --replace
+   2210    2160 shv3ps    3.8 /home/shv3ps/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node /home/shv3ps/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/out/bootstrap-fork --type=agentHost --logsPath /home/shv3ps/.vscode-server/data/logs/20261216T223431 --user-data-dir /home/shv3ps/.vscode-server/data --telemetry-level all
+
+=== Подозрительные учётные записи ===
+Пользователи с пустым паролем в /etc/shadow:
+  (не найдены)
+
+Пользователи с UID=0 (кроме root):
+  (не найдены)
+
+=== Файлы с SUID ===
+В /usr/bin:
+   980653    164 -rwsr-xr-x   1 root     root       166848 июл 15 08:02 /usr/bin/ntfs-3g
+   917734     72 -rwsr-xr-x   1 root     root        70888 апр 19  2025 /usr/bin/chfn
+   919377     20 -rwsr-xr-x   1 root     root        18816 июл 31 18:34 /usr/bin/newgrp
+   919882     84 -rwsr-xr-x   1 root     root        84360 июл 31 18:34 /usr/bin/su
+   917740    116 -rwsr-xr-x   1 root     root       118168 апр 19  2025 /usr/bin/passwd
+   966381     32 -rwsr-xr-x   1 root     root        30952 янв 17  2025 /usr/bin/pkexec
+   920719     56 -rwsr-xr-x   1 root     root        55688 июл 31 18:34 /usr/bin/umount
+   972101     40 -rwsr-xr-x   1 root     root        39224 июл 16  2025 /usr/bin/fusermount3
+   917739     88 -rwsr-xr-x   1 root     root        88568 апр 19  2025 /usr/bin/gpasswd
+   954413    300 -rwsr-xr-x   1 root     root       306456 апр 11  2026 /usr/bin/sudo
+   917736     52 -rwsr-xr-x   1 root     root        52936 апр 19  2025 /usr/bin/chsh
+   920717     72 -rwsr-xr-x   1 root     root        72072 июл 31 18:34 /usr/bin/mount
+
+В /usr/sbin:
+   981062    420 -rwsr-xr--   1 root     dip        428424 фев 18  2025 /usr/sbin/pppd
+
+=== Диски ===
+Устройство | Объём | Сектор (Б) | Секторов | Модель
+/dev/sda | 2G | 512 | 4194304 | VBOX HARDDISK
+/dev/sdb | 2G | 512 | 4194304 | VBOX HARDDISK
+/dev/sdc | 2G | 512 | 4194304 | VBOX HARDDISK
+/dev/sdd | 2G | 512 | 4194304 | VBOX HARDDISK
+/dev/sde | 2G | 512 | 4194304 | VBOX HARDDISK
+/dev/sdf | 2G | 512 | 4194304 | VBOX HARDDISK
+/dev/sdg | 20G | 512 | 41943040 | VBOX HARDDISK
+/dev/sdh | 2G | 512 | 4194304 | VBOX HARDDISK
+/dev/sdi | 2G | 512 | 4194304 | VBOX HARDDISK
+
+=== Разделы ===
+Раздел | Диск | Размер | Таблица разделов | PARTUUID
+/dev/sda1 | /dev/sda | 2G | gpt | c925b9bc-8e20-4d1d-aeee-ce8b89f40a08
+/dev/sdb1 | /dev/sdb | 2G | gpt | 9f20802a-d729-4085-bc5d-a1baefbfc6af
+/dev/sdc1 | /dev/sdc | 2G | gpt | 4e662236-ba0e-49d5-a0d0-67a38024f089
+/dev/sdd1 | /dev/sdd | 2G | gpt | d48bd8fe-f3fe-43f4-9489-4bac08b08ce6
+/dev/sde1 | /dev/sde | 2G | gpt | ab491a2d-ee6f-458d-8fff-146c8483d03f
+/dev/sdf1 | /dev/sdf | 2G | gpt | c9266d3e-990b-4216-8af9-e407d70c6b71
+/dev/sdg1 | /dev/sdg | 19G | dos | c7f8f2fa-01
+/dev/sdg2 | /dev/sdg | 1K | dos | c7f8f2fa-02
+/dev/sdg5 | /dev/sdg | 1022M | dos | c7f8f2fa-05
+/dev/sdh1 | /dev/sdh | 2G | gpt | 2093c5dc-17a3-4db0-ab51-0462d4f98c65
+/dev/sdi1 | /dev/sdi | 2G | gpt | 733e3025-93b0-46a1-8069-4c8c6f2af7c3
+
+=== Файловые системы ===
+Устройство | Тип | UUID | Метка | Размер | Занято | Исп.%
+/dev/sda1 | ext4 | a97c6c8b-3cfc-48fc-ad12-f4d57e7dc099 | — | 2G | — | —
+/dev/sdb1 | LVM2_member | mQaOLe-f8R7-U6Cl-cWbZ-d5QT-vmhf-uJy4cW | — | 2G | — | —
+/dev/mapper/gr01-lv_linear | ext4 | 23ceaced-ee0f-4bc6-9033-c1a3fbe87366 | — | 3.9G | 800K | 1%
+/dev/sdc1 | LVM2_member | xbSbUa-Rxv1-Pazy-J6SZ-TROF-wui7-AI4fUd | — | 2G | — | —
+/dev/sdd1 | LVM2_member | BC2GkL-lO0s-m8zL-1CCH-fXh7-iRWe-OFhqBq | — | 2G | — | —
+/dev/mapper/gr02-lv_stripe | ext4 | 08b325fd-2042-4e58-8a7b-78a727bb1591 | — | 3.9G | 1.1M | 1%
+/dev/sde1 | LVM2_member | pARHEB-XmVJ-QzQZ-ycJ5-xcCl-CprZ-qqbDnw | — | 2G | — | —
+/dev/sdf1 | LVM2_member | C8dw39-fW8T-0rSV-Bt6q-dxWd-jMMH-Dc0dzn | — | 2G | — | —
+/dev/mapper/gr03-lv_mirror | ext4 | 2f1c1956-1e58-4493-b106-094e189a0353 | — | 974M | 284K | 1%
+/dev/sdg1 | ext4 | 2e0a8168-418d-4abb-97c4-616b859afb38 | — | 19G | 13G | 72%
+/dev/sdg2 | — | — | — | 1K | — | —
+/dev/sdg5 | swap | 7e317427-4188-4f2c-8b3c-30536cd6eb39 | — | 1022M | — | —
+/dev/sdh1 | LVM2_member | 1ukLX1-2OmN-xSQ8-gI42-1mjA-jSEN-3Z5L8c | — | 2G | — | —
+/dev/sdi1 | LVM2_member | Ukv5xt-KHvj-uIG4-sIxy-wkMa-rzT5-HimSQJ | — | 2G | — | —
+
+=== Точки монтирования ===
+Смонтированные дисковые ФС:
+Источник | Точка монтирования | Тип | Опции
+
+Сверка с /etc/fstab:
+  [смонтировано]    / (ext4) <- UUID=2e0a8168-418d-4abb-97c4-616b859afb38
+  [НЕ СМОНТИРОВАНО] /media/cdrom0 (udf,iso9660) <- /dev/sr0
+  [смонтировано]    /mnt/vol1 (ext4) <- /dev/mapper/gr01-lv_linear
+  [смонтировано]    /mnt/vol2 (ext4) <- /dev/mapper/gr02-lv_stripe
+  [смонтировано]    /mnt/vol3 (ext4) <- /dev/mapper/gr03-lv_mirror
+Несмонтированных записей в /etc/fstab: 1
+
+=== LVM ===
+Физические тома (PV):
+  PV | VG | Fmt | Attr | PSize | PFree
+  /dev/sdb1 | gr01 | lvm2 | a-- | <2.00g | 0 
+  /dev/sdc1 | gr01 | lvm2 | a-- | <2.00g | 0 
+  /dev/sdd1 | gr02 | lvm2 | a-- | <2.00g | 0 
+  /dev/sde1 | gr02 | lvm2 | a-- | <2.00g | 0 
+  /dev/sdf1 | gr03 | lvm2 | a-- | <2.00g | 1016.00m
+  /dev/sdh1 | gr01 | lvm2 | a-- | <2.00g | <1.99g
+  /dev/sdi1 | gr03 | lvm2 | a-- | <2.00g | 1016.00m
+
+Группы томов (VG):
+  VG | #PV | #LV | Attr | VSize | VFree | Ext
+  gr01 | 3 | 1 | wz--n- | <5.99g | <1.99g | 4.00m
+  gr02 | 2 | 1 | wz--n- | 3.99g | 0  | 4.00m
+  gr03 | 2 | 1 | wz--n- | 3.99g | 1.98g | 4.00m
+
+Логические тома (LV):
+  LV | VG | Attr | LSize | Type | Cpy%Sync | Origin
+  lv_linear | gr01 | -wi-ao---- | 4.00g | linear |  | 
+  lv_linear | gr01 | -wi-ao---- | 4.00g | linear |  | 
+  lv_linear | gr01 | -wi-ao---- | 4.00g | linear |  | 
+  lv_stripe | gr02 | -wi-ao---- | 3.99g | striped |  | 
+  lv_mirror | gr03 | rwi-aor--- | 1.00g | raid1 | 100.00 | 
+
+Отображение и устройства LV:
+  LV | VG | Attr | LSize | Type | Cpy%Sync | Devices
+  lv_linear | gr01 | -wi-ao---- | 4.00g | linear |  | /dev/sdb1(0)
+  lv_linear | gr01 | -wi-ao---- | 4.00g | linear |  | /dev/sdc1(0)
+  lv_linear | gr01 | -wi-ao---- | 4.00g | linear |  | /dev/sdh1(0)
+  lv_stripe | gr02 | -wi-ao---- | 3.99g | striped |  | /dev/sdd1(0),/dev/sde1(0)
+  lv_mirror | gr03 | rwi-aor--- | 1.00g | raid1 | 100.00 | lv_mirror_rimage_0(0),lv_mirror_rimage_1(0)
+  [lv_mirror_rimage_0] | gr03 | iwi-aor--- | 1.00g | linear |  | /dev/sdi1(1)
+  [lv_mirror_rimage_1] | gr03 | iwi-aor--- | 1.00g | linear |  | /dev/sdf1(1)
+  [lv_mirror_rmeta_0] | gr03 | ewi-aor--- | 4.00m | linear |  | /dev/sdi1(0)
+  [lv_mirror_rmeta_1] | gr03 | ewi-aor--- | 4.00m | linear |  | /dev/sdf1(0)
+
+=== Docker ===
+Версия клиента: 29.10.2
+Версия сервера: 29.10.2
+
+Образы:
+Репозиторий | Тег | ID | Размер
+my-ubuntu | 1.0 | f5021be38494 | 119MB
+nginx | latest | de707b1306d4 | 255MB
+mysql | 8.0 | 7dcddc01f13b | 1.1GB
+hello-world | latest | 8c1bdbe92e92 | 25.9kB
+wordpress | 6.8-php8.3-apache | 30bff39330d1 | 1.06GB
+ubuntu | latest | a8417def3fc3 | 163MB
+
+Запущенные контейнеры:
+ID | Имя | Образ | Статус | Порты
+99ece7939b67 | wp_web | wordpress:6.8-php8.3-apache | Up 8 minutes | 0.0.0.0:8080->80/tcp, [::]:8080->80/tcp
+f879b34de473 | wp_db | mysql:8.0 | Up 8 minutes | 3306/tcp, 33060/tcp
+
